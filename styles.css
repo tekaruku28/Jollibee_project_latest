@@ -14,7 +14,14 @@ html,body{
     margin:0;
     padding:0;
     color:var(--text);
-    background:#fff
+    background:#fff;
+    height:100%
+}
+
+body{
+    display:flex;
+    flex-direction:column;
+    min-height:100vh
 }
 
 .container{
@@ -210,16 +217,22 @@ body {
 .rewards-list {
   list-style: none;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-  gap: 1rem;
+  grid-template-columns: repeat(3, 1fr); /* ✅ force 3 columns */
+  gap: 1.5rem;                            /* spacing between boxes */
+  max-width: 900px;                       /* keep a nice width */
+  margin: 2rem auto;                      /* center grid */
+  padding: 0;
 }
+
 .rewards-list li {
   background: #fff;
-  padding: 1rem;
+  padding: 1.2rem;
   text-align: center;
   border-radius: 8px;
   box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  font-weight: 500;
 }
+
 
 .franchise-info form input,
 .franchise-info form textarea {
