@@ -21,7 +21,7 @@
       <nav class="main-nav" id="mainNav">
         <ul>
           <li class="has-dropdown">
-            <a href="#">Menu</a>
+            <a href="menu.html">Menu</a>
             <div class="dropdown">
               <ul>
                 <li><a href="#">Fried Chicken</a></li>
@@ -72,31 +72,29 @@
 
   <!-- [Include your site-header, mobile nav, topbar here] -->
 
-  <section class="hero">
-    <div class="hero-bg" style="background-image:url('assets/locations-hero.jpg')"></div>
-    <div class="hero-content container">
-      <h1>Restaurants Near Me</h1>
-      <p>Order food from Jollibee locations across the United States and Canada.</p>
-      <form class="location-search">
-        <input type="text" placeholder="Search for a location">
-        <button type="submit" class="btn primary">Search</button> <br><br>
-        <button type="button" class="btn ghost">Use My Location</button>
-      </form>
+  <main>
+    <section class="hero">
+      <div class="hero-bg" style="background-image:url('assets/locations-hero.jpg')"></div>
+      <div class="hero-content container">
+        <h1>Restaurants Near Me</h1>
+        <p>Order food from Jollibee locations across the United States and Canada.</p>
+        <form class="location-search">
+          <input type="text" placeholder="Search for a location">
+          <button type="submit" class="btn primary">Search</button> <br><br>
+          <button type="button" class="btn ghost">Use My Location</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- you can add a placeholder for results -->
+    <div class="container location-results">
+      <!-- Example placeholder; actual dynamic list would appear here -->
+      <p class="text-muted">Search results will appear here</p>
     </div>
-  </section>
-  
-  <!-- you can add a placeholder for results -->
-  <div class="container location-results">
-    <!-- Example placeholder; actual dynamic list would appear here -->
-    <p class="text-muted">Search results will appear here</p>
-  </div>
+  </main>
 
   <!-- footer same as index -->
-  <!-- [Include your site-footer here] -->
-  <script src="script.js"></script>
-</body>
-
-<footer class="site-footer" role="contentinfo">
+  <footer class="site-footer" role="contentinfo">
     <div class="container footer-grid">
       <div>
         <img src="/Jollibee/images/jb logo.jpg" alt="logo" style="width:100px">
@@ -121,5 +119,8 @@
     </div>
     <div class="footer-bottom container"><small>© 2025 Jollibee (Replica for learning)</small></div>
   </footer>
+
+  <script src="script.js"></script>
+</body>
   
 </html>
